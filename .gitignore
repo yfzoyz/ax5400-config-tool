@@ -1,0 +1,7 @@
+dist/
+*.exe
+config.bin
+patched_config.bin
+config.xml
+*.muse-github-snapshot-sync.json
+*.muse-github-snapshot-sync.json.tmp-*
